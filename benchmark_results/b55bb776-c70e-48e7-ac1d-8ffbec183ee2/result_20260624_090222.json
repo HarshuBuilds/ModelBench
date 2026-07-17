@@ -1,0 +1,11 @@
+{
+  "run_id": "b55bb776-c70e-48e7-ac1d-8ffbec183ee2",
+  "benchmark_version": "reasoning_v1",
+  "model_name": "gpt-120b",
+  "provider": "openai-compatible",
+  "latency_ms": 4779.0,
+  "timestamp": "2026-06-24T03:32:22.121195",
+  "response_text": "[dummy response]",
+  "tokens_used": 0,
+  "provider_id": "openai-compatible"
+}

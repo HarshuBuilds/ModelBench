@@ -1,0 +1,15 @@
+[project]
+name = "modelbench"
+version = "0.1.0"
+description = "A sample project using Python 3.13, Pydantic v2, and FastAPI"
+requires-python = ">=3.13"
+dependencies = [
+    "pydantic>=2.0",
+    "fastapi>=0.110.0",  # future dependency
+]
+
+[project.scripts]
+# Expose the ModelBench CLI as the `modelbench` command.
+# The entry point points to the `main` function defined in
+# `modelbench/adapters/cli/main.py`.
+modelbench = "modelbench.adapters.cli.main:main"

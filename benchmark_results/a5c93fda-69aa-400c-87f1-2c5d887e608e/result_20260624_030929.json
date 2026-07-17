@@ -1,0 +1,8 @@
+{
+  "run_id": "a5c93fda-69aa-400c-87f1-2c5d887e608e",
+  "benchmark_version": "reasoning_v1",
+  "model_name": "gpt-120b",
+  "provider": "unknown",
+  "latency_ms": 0.0,
+  "timestamp": "2026-06-23T21:39:29.127744"
+}
